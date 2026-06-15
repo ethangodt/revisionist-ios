@@ -92,3 +92,17 @@ struct FoilCard: View {
         )
     }
 }
+
+#Preview {
+    ZStack {
+        Color(white: 0.05).ignoresSafeArea()
+        FoilCard(
+            item: CardItem(symbol: "star.fill", base: .indigo),
+            tiltX: 0.3,
+            tiltY: -0.2,
+            isLifted: false
+        )
+        .frame(width: 160, height: 160)
+    }
+    .preferredColorScheme(.dark)
+}
